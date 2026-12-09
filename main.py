@@ -3,7 +3,7 @@ import os
 STORY = (
     "Every night at 11, my home agent emails its summary: door locked, "
     "lights off, kettle boiled twice. "
-    "Tonight's summary said the kettle boiled three times, the third at "
+    "Tonight's summary listed the kettle boiled three times, the third at "
     "3:12, and I have been the only person in the house, asleep since ten."
 )
 
